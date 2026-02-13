@@ -9,7 +9,8 @@ function Home() {
   const filteredPosts = postsData.filter((post) =>
     post.title.toLowerCase().includes(search.toLowerCase()) ||
     post.description.toLowerCase().includes(search.toLowerCase()) ||
-    post.tags.join(" ").toLowerCase().includes(search.toLowerCase())
+    post.tags.join(" ").toLowerCase().includes(search.toLowerCase()) ||
+    post.author.toLowerCase().includes(search.toLowerCase())
   );
 
   return (
