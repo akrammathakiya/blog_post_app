@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Learn React Basics",
+    "description": "Introduction to React fundamentals.",
+    "tags": ["react", "javascript"],
+    "author": "John Doe"
+  },
+  {
+    "id": 2,
+    "title": "Advanced JavaScript",
+    "description": "Deep dive into JS concepts.",
+    "tags": ["javascript"],
+    "author": "Jane Smith"
+  },
+  {
+    "id": 3,
+    "title": "React Router Guide",
+    "description": "Navigation in React apps.",
+    "tags": ["react", "routing"],
+    "author": "John Doe"
+  }
+]
